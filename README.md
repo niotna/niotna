@@ -10,13 +10,13 @@ I'm Antoine, a passionate Web Developer from France.
 <!--START_SECTION:waka-->
 
 ```txt
-From: 31 October 2025 - To: 31 October 2026
+From: 22 December 2025 - To: 22 December 2026
 
-Total Time: 450 hrs 13 mins
+Total Time: 451 hrs 25 mins
 
-PHP              316 hrs 26 mins       █████████████████▓░░░░░░░   70.29 %
-Twig             18 hrs 50 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.18 %
-.env file        14 hrs 26 mins        ▓░░░░░░░░░░░░░░░░░░░░░░░░   03.21 %
+PHP              317 hrs 18 mins       █████████████████▓░░░░░░░   70.29 %
+Twig             18 hrs 50 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.17 %
+.env file        14 hrs 26 mins        ▓░░░░░░░░░░░░░░░░░░░░░░░░   03.20 %
 JavaScript       12 hrs 8 mins         ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.69 %
 ```
 
