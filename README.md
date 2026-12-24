@@ -10,7 +10,7 @@ I'm Antoine, a passionate Web Developer from France.
 <!--START_SECTION:waka-->
 
 ```txt
-From: 22 December 2025 - To: 22 December 2026
+From: 23 December 2025 - To: 23 December 2026
 
 Total Time: 451 hrs 25 mins
 
